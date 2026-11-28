@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chartkit · charts from scratch</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="aurora" aria-hidden="true"></div>
+<main class="shell">
+<header><div class="brand"><span class="logo"></span><div><h1>Chartkit</h1><p>Bakery sales · 2026 sample</p></div></div>
+<div class="seg" id="seg"><button data-m="rev" class="on">Revenue</button><button data-m="ord">Orders</button></div>
+<button id="theme" aria-label="Toggle theme"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button></header>
+<section class="kpis" id="kpis"></section>
+<section class="grid">
+<div class="card wide"><div class="ch"><h2 id="t1">Revenue by month</h2><span id="delta" class="pill"></span></div><div id="line" class="chart"></div></div>
+<div class="card"><h2>Sales by channel</h2><div id="donut" class="chart small"></div><ul id="leg" class="leg"></ul></div>
+<div class="card"><h2>Orders by month</h2><div id="bars" class="chart small"></div></div>
+</section></main>
+<div id="tip" class="tip"></div>
+<script type="module" src="app.js"></script></body></html>
